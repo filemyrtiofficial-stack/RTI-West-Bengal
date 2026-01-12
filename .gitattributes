@@ -1,0 +1,5 @@
+# Mark PDF files as binary to prevent line ending conversion
+*.pdf binary
+
+# Ensure text files use consistent line endings
+* text=auto
